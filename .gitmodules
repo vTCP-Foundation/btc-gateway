@@ -1,0 +1,3 @@
+[submodule "development"]
+	path = development
+	url = git@github.com:vTCP-Foundation/btc-gateway-dev.git
